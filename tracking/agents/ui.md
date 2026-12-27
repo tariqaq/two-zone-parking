@@ -39,6 +39,8 @@ State: done against the real timeline; verify_ui: 346 wire cards, 130 parts, no 
 
 - Close-up tabs: always 24px, within their square, hole whole (tabLabel in ui.tsx). dev/ui-labels.tsx measured 2986 labels: 0 too wide, 0 without hole.
 
+- Round 2: card says "available A/B"; meter tabs name both holes, red/black (meterTab, 20 of 20 fit, widest 241px); preview beats get note "Preview, do not fit yet"; lower card starts y548, upper close-up ends y518, no overlap. Lint, verify_ui, ui-labels, ui-bands pass.
+
 ## Commands
 - from film/: npx kinetograph still dev/ui-test.tsx <frame> -o <png>
 - npx kinetograph lint dev/ui-test.tsx

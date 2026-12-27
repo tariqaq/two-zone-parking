@@ -31,6 +31,10 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 21:31 | Camera round 1 done | Close-ups of both leg holes for every small part, tests framed on what they test, 73 test scenes checked by code. |
 | 21:32 | Camera speed measured over all 118,693 frames | 2.4 percent of the frames move faster than 30 px, top 167 px. Sent back with a limit of 32 px. |
 | 21:35 | Tracking extended | Table of all agents, their notes and the review reports are now part of every sync. |
+| 21:36 | Camera speed limit in place | Highest speed 31 px per frame, before 167. |
+| 21:38 | Second picture set, 887 pictures, six new reviewers | Round 1 confirmed solved except four points; 1 new blocker, 6 major, about 30 minor. |
+| 21:42 | 238 wire ends hidden by passing wires in close-ups found by code | All freed, 0 left of 692 ends. |
+| 21:46 | Missing 3D layer in 10 pictures traced to several renders sharing the GPU | Each segment is now checked and drawn again when needed; the check catches a planted fault. |
 
 ## Before 2026-12-27
 

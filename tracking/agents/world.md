@@ -34,3 +34,9 @@ State: review round done (probe, J1 marks, meter, name tags, close-up hiding, LE
 ## Close-up wire cut
 - In insets only, wires not ending in the ringed hole and within 1.6 mm of it are cut 3.2 mm around it (cutAround in world.ts).
 - Checked on 692 wire ends: hidden before 238 (placed wires), 410 (all wires); now 0. Stills: W212, W216.
+
+## Review round 2 (last batch)
+- Electrolytics: pale stripe sleeve with minus dashes turned towards the camera, white top segment with "-".
+- LED "+" tags only in LED part beats (inset label "LEDn ..." and glow > .35). Jack screws cross slot.
+- Probe touches chip pins at the leg (also lifted chips), leans away from the body; probed inset near plane 165.
+- "BLACK" tag at the black meter lead's hole in close-ups. Stills checked: c0-t20, c1-p-C28, c1-x07, c0-t06, c1-p-J1, c4-p-LED8.
