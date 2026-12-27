@@ -14,6 +14,8 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 20:44 | Second render test, instanced geometry | 38 ms a frame. NVENC works through the system ffmpeg, about 20 frames per second in one process. |
 | 20:45 | Wrote the shared spec and started seven more agents | Eight run in parallel: voice, 3D world, script, camera, overlay, car park, sound, render and checking tools. |
 | 20:47 | Set up the tracking files and the sync script | Every sync commits the video source locally and pushes these files. |
+| 20:52 | First joined pictures: 3D boards, overlay and close-ups together | Work, with faults listed in the review sheet. |
+| 20:54 | Reviewed camera, overlay, script and car park with separate checks | Data correct everywhere. Four modules sent back with a list of changes. |
 
 ## Before 2026-12-27
 
