@@ -1,0 +1,58 @@
+VERIFY REPORT
+
+SIMULATION
+  reset: PASS (40 checks, 0 failures)
+  64pairs: PASS (64 checks, 0 failures)
+  clamp: PASS (288 checks, 0 failures)
+  simultaneous: PASS (384 checks, 0 failures)
+  longhold: PASS (8 checks, 0 failures)
+  gateop: PASS (12 checks, 0 failures)
+  resetled: PASS (5 checks, 0 failures)
+  random: PASS (48133 checks, 0 failures)
+
+STATIC
+  holes: PASS
+  shorts: PASS
+  outputs: PASS
+  floating: PASS
+  power: PASS
+  pinout: PASS
+  orientation: PASS
+  button: PASS
+  pulls: PASS
+  ne555: PASS
+  values: PASS
+  decoupling: PASS
+  led: PASS
+  segment: PASS
+  mapping: PASS
+  netnames: PASS
+  paths: PASS
+  timing: PASS
+
+INFO
+  holes used: 1306, pins 616, wires 346
+  driven output nodes: 124
+  decoupling: 25/25 ICs
+  LEDs with single 470: 11/11; lit segments with single 470: 23 (expect 23)
+  random: 24000 car-button presses, 134 resets, 48133 state checks, 64 pairs visited
+  74LS191 D/U or CTEN changes while CLK low (outside reset): 0
+  LED drivers: GOP=U2.10, RST=U2.8, FULL_A=U10.12, FULL_B=U11.12, EMPTY_A=U24.2, AV_A=U25.3, REC_A=U25.8, NONE=U24.6, EMPTY_B=U24.4, AV_B=U25.6, REC_B=U25.11
+  path ends checked: 346 wires, 0 mismatched
+
+SPARE GATE INPUTS (13 spare gates)
+  U2 74LS14 gate out pin 12: pin 13(BB1 f52)=GND
+  U6 74LS86 gate out pin 8: pin 9(BB1 f40)=GND, pin 10(BB1 f39)=GND
+  U6 74LS86 gate out pin 11: pin 12(BB1 f37)=GND, pin 13(BB1 f36)=GND
+  U7 74LS32 gate out pin 11: pin 12(BB1 f45)=GND, pin 13(BB1 f44)=GND
+  U15 74LS08 gate out pin 11: pin 12(BB3 f12)=GND, pin 13(BB3 f11)=GND
+  U16 74LS32 gate out pin 8: pin 9(BB3 f23)=GND, pin 10(BB3 f22)=GND
+  U16 74LS32 gate out pin 11: pin 12(BB3 f20)=GND, pin 13(BB3 f19)=GND
+  U17 74LS86 gate out pin 8: pin 9(BB3 f31)=GND, pin 10(BB3 f30)=GND
+  U17 74LS86 gate out pin 11: pin 12(BB3 f28)=GND, pin 13(BB3 f27)=GND
+  U23 74LS11 gate out pin 8: pin 9(BB5 f25)=GND, pin 10(BB5 f24)=GND, pin 11(BB5 f23)=GND
+  U24 74LS04 gate out pin 8: pin 9(BB5 f33)=GND
+  U24 74LS04 gate out pin 10: pin 11(BB5 f31)=GND
+  U24 74LS04 gate out pin 12: pin 13(BB5 f29)=GND
+
+ERRORS (0)

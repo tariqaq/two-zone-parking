@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Two-Zone Parking: 3D breadboard</title>
+<link rel="icon" href="data:,">
+<!--
+Three.js, used under the MIT License:
+@@LICENSE@@
+-->
+<style>@@CSS@@</style>
+</head>
+<body>
+<header>
+  <h1>Two-Zone Parking: 3D breadboard</h1>
+  <nav id="views" aria-label="Camera views"></nav>
+</header>
+<main>
+  <div id="stage">
+    <canvas id="gl" aria-label="3D view of the five breadboards. Drag to orbit, right drag or two fingers to pan, wheel or pinch to zoom."></canvas>
+    <div id="tip" hidden></div>
+    <div id="banner" hidden></div>
+  </div>
+  <aside id="panel">
+    <div id="tabs" role="tablist">
+      <button role="tab" data-tab="find">Find</button>
+      <button role="tab" data-tab="info">Info</button>
+      <button role="tab" data-tab="build">Build</button>
+      <button role="tab" data-tab="run" id="runtab">Run</button>
+      <button role="tab" data-tab="erc">Checks</button>
+      <button id="collapse" aria-expanded="true">Hide</button>
+    </div>
+    <div class="body">
+      <section id="tab-find">
+        <label for="q">Search part, net, wire or hole</label>
+        <input id="q" type="search" placeholder="U3, A_IN, W012, BB1 e12" autocomplete="off" spellcheck="false">
+        <div id="results"></div>
+        <label for="stageSel">Show up to stage</label>
+        <select id="stageSel">
+          <option value="1">1: power</option>
+          <option value="2">2: Sub 2</option>
+          <option value="3">3: Sub 1 and buttons</option>
+          <option value="4">4: Sub 5</option>
+          <option value="5">5: Sub 3</option>
+          <option value="6" selected>6: Sub 4 (everything)</option>
+        </select>
+        <label class="check"><input type="checkbox" id="showWires" checked> Show wires</label>
+        <label class="check"><input type="checkbox" id="showLabels" checked> Show labels</label>
+        <p class="muted">Tap or click a part, pin or wire to see its connections.</p>
+      </section>
+      <section id="tab-info"></section>
+      <section id="tab-build">
+        <div id="bmText"></div>
+        <div class="row"><button id="bmPrev">Previous</button><button id="bmNext">Next</button></div>
+        <div class="row"><label for="bmNum">Go to wire no.</label><input id="bmNum" type="number" min="1" inputmode="numeric"></div>
+        <div class="row"><button id="bmStart">Start wire-by-wire</button><button id="bmExit" hidden>Exit build mode</button></div>
+      </section>
+      <section id="tab-run">
+        <p class="muted">Press and hold. The 3D push buttons work too.</p>
+        <div id="simBtns"></div>
+        <p id="counts" aria-live="polite"></p>
+        <p id="ledText" aria-live="polite"></p>
+      </section>
+      <section id="tab-erc"><div id="erc"></div></section>
+    </div>
+  </aside>
+</main>
+<script type="importmap">@@IMPORTMAP@@</script>
+<script>
+const BOARDS = @@BOARDS@@;
+const PARTS = @@PARTS@@;
+const NETS = @@NETS@@;
+</script>
+<script>@@CORE@@</script>
+<script>@@SIM@@</script>
+<script type="module">@@APP@@</script>
+</body>
+</html>
