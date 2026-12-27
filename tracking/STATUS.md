@@ -1,6 +1,6 @@
 # Status
 
-Last sync: 2026-12-27 20:48
+Last sync: 2026-12-27 20:52
 
 **Now:** eight agents are building the modules of the build video in parallel.
 **Next:** join the modules, render the opening and one build chapter as a draft, review, fix.

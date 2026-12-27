@@ -7,7 +7,7 @@ Every module is checked by the orchestrator with its own test before it is used.
 | Voice | Listen test by numbers, transcription of the samples by a second model, licence read at the source, same voice over many short lines | waiting |
 | Narration script | Separate checker: 346 wires once and in order, 130 parts in the right stage, hole names and colours equal to `source/data.json`; test values run again in the simulator; whole text read | waiting |
 | 3D world | Stills of all boards and each wire phase compared with the published page; frame time and data size measured | waiting |
-| Camera and timeline | Both holes of all 346 wires inside the picture area; nothing placed is lost later; same frame gives the same state twice | waiting |
+| Camera and timeline | Both holes of all 346 wires inside the picture area; nothing placed is lost later; same frame gives the same state twice | Passed on a stand-in script: 0 problems, tilt 30 to 40 degrees, 4 wires with holes closer than 12 px (lowest 10.0). Repeat on the real script. |
 | Overlay and captions | Stills in every chapter: text matches the data, no overlap, readable at phone size | waiting |
 | Miniature car park | Car count equals the sign; recommendation equals the simulator for all 64 pairs | waiting |
 | Sound | Loudness and peak measured with ffmpeg; clicks at the seat times; speech in front | waiting |
