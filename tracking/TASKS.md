@@ -16,7 +16,7 @@
 - [x] Review by separate agents, one or more per chapter: holes, colours, captions, sound, readability
 - [x] Fixes, then a second review of what changed
 - [x] Final render, 1920 x 1080, 30 fps, checked for length, sound and frozen frames
-- [ ] Final file delivered
+- [x] Final file delivered
 
 ## Design
 - [x] Gates 1 to 4, published

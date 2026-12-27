@@ -47,6 +47,7 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 23:09 | Full film rendered | 1920 x 1080, 30 frames per second, 134,463 frames, 74.7 minutes, 4.7 GB, 8 chapter marks. |
 | 23:12 | Every frame scanned | No black, empty or damaged frame, no flashes, no still picture longer than 6 seconds. Sound -16.1 LUFS, peak -1.3 dB, same length as the picture. |
 | 23:13 | Voice timing measured in the finished file | 60 lines, 0 ms offset. |
+| 00:04 | Film delivered | Full file, on the laptop and on the phone. |
 
 ## Before 2026-12-27
 
