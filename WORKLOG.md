@@ -35,6 +35,14 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 21:38 | Second picture set, 887 pictures, six new reviewers | Round 1 confirmed solved except four points; 1 new blocker, 6 major, about 30 minor. |
 | 21:42 | 238 wire ends hidden by passing wires in close-ups found by code | All freed, 0 left of 692 ends. |
 | 21:46 | Missing 3D layer in 10 pictures traced to several renders sharing the GPU | Each segment is now checked and drawn again when needed; the check catches a planted fault. |
+| 21:52 | Last camera fixes done | Probe lesson shows the true states; unplug, move and result are now close-ups. |
+| 21:53 | Sound review | Loudness and clarity passed. Clicks were early or missing for groups of parts; they now follow the picture (0 frames difference on 200 tests). |
+| 21:56 | Final check of 517 pictures by two new reviewers | No blocker and no major finding. |
+| 22:00 | Texts frozen | 615 steps, 134,463 frames, 74.7 minutes. All 346 wire lines understood exactly by a second model. |
+| 22:02 | Final sound mix | 74.7 minutes, -16.0 LUFS, peak -1.8 dB. |
+| 22:12 | True cause of the empty pictures found | Too many render workers at once, not other programs. With 2 workers 0 of 272 pictures are empty. |
+| 22:13 | Final chapter rendered and scanned | 5,687 frames, none empty, no flashes, no freezes. |
+| 22:14 | Progress snippet 4 sent, full render started | 111 segments left. |
 
 ## Before 2026-12-27
 
