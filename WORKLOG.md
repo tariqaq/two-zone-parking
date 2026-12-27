@@ -22,6 +22,12 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 21:06 | 3D world accepted; cause of slow rendering found and removed | From about 0.5 to 36 frames per second at 1080p. |
 | 21:08 | Progress snippet 2 sent | Opening and the first wires, 83 seconds, no voice yet. |
 | 21:08 | All 601 voice lines spoken | 56.8 minutes of speech, in check. |
+| 21:12 | Every step of the film rendered as pictures, 776 in 64 seconds | Six new agents reviewed all of them: 4 blockers, about 25 major and 45 minor findings. |
+| 21:17 | Fix round 1 given to script, overlay, 3D world and camera | One blocker was a safety fault: 9 V measured on a connected circuit. |
+| 21:23 | Progress snippet 3 sent | Counters chapter with voice, music and captions, 133 seconds. |
+| 21:24 | Script accepted again | 607 steps. All 79 light and digit states match an independent set of rules. |
+| 21:28 | Render and checking tools accepted for use | About 46 frames per second, so about 43 minutes for the 66 minute film. |
+| 21:28 | Voice check found wording traps | "Next red" sounds like "next read", "twenty to" like "twenty-two". All wire lines are being reworded. |
 
 ## Before 2026-12-27
 
