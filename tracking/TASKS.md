@@ -9,7 +9,8 @@
 - [x] Modules joined, first draft stills
 - [x] Progress snippet 1
 - [ ] Draft of all eight chapters
-- [ ] Progress snippets 2 and 3
+- [x] Progress snippet 2
+- [ ] Progress snippets 3 and 4
 - [ ] Review by separate agents, one or more per chapter: holes, colours, captions, sound, readability
 - [ ] Fixes, then a second review of what changed
 - [ ] Final render, 1920 x 1080, 30 fps, checked for length, sound and frozen frames

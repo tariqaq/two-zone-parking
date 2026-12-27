@@ -19,6 +19,9 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 21:00 | Script accepted after one revision | 601 lines, chips after wires as in the checklist, about 63 minutes. |
 | 21:03 | Progress snippet 1 sent | Car park opening, 27 seconds. |
 | 21:04 | Voice for chapter 0 done | 34 lines, 184 seconds, all heard correctly by a second model. |
+| 21:06 | 3D world accepted; cause of slow rendering found and removed | From about 0.5 to 36 frames per second at 1080p. |
+| 21:08 | Progress snippet 2 sent | Opening and the first wires, 83 seconds, no voice yet. |
+| 21:08 | All 601 voice lines spoken | 56.8 minutes of speech, in check. |
 
 ## Before 2026-12-27
 
