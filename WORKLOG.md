@@ -16,6 +16,9 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 20:47 | Set up the tracking files and the sync script | Every sync commits the video source locally and pushes these files. |
 | 20:52 | First joined pictures: 3D boards, overlay and close-ups together | Work, with faults listed in the review sheet. |
 | 20:54 | Reviewed camera, overlay, script and car park with separate checks | Data correct everywhere. Four modules sent back with a list of changes. |
+| 21:00 | Script accepted after one revision | 601 lines, chips after wires as in the checklist, about 63 minutes. |
+| 21:03 | Progress snippet 1 sent | Car park opening, 27 seconds. |
+| 21:04 | Voice for chapter 0 done | 34 lines, 184 seconds, all heard correctly by a second model. |
 
 ## Before 2026-12-27
 

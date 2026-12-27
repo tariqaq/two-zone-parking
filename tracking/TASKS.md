@@ -4,10 +4,10 @@
 - [x] Read both tools, install the renderer, measure speed
 - [x] Shared spec and file contract for the agents
 - [ ] Voice chosen, all lines spoken and checked by transcription
-- [ ] Script: all 130 parts and 346 wires, checked by code against `source/data.json`
+- [x] Script: all 130 parts and 346 wires, checked by code against `source/data.json`
 - [ ] 3D world, camera, overlay, car park, sound, render tools
-- [ ] Modules joined, first draft stills
-- [ ] Progress snippet 1
+- [x] Modules joined, first draft stills
+- [x] Progress snippet 1
 - [ ] Draft of all eight chapters
 - [ ] Progress snippets 2 and 3
 - [ ] Review by separate agents, one or more per chapter: holes, colours, captions, sound, readability
