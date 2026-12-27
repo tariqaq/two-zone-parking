@@ -1,9 +1,9 @@
 # Status
 
-Last sync: 2026-12-27 22:15
+Last sync: 2026-12-27 23:13
 
-**Now:** full render, 111 of 116 segments left at 22:14 (about one hour).
-**Next:** scan of every frame, sound and length check, then delivery on the laptop.
+**Now:** the film is finished and checked; it is being delivered.
+**Next:** hardware build by the students.
 **Blocked:** nothing.
 
 | Module | State | Note |
@@ -15,7 +15,7 @@ Last sync: 2026-12-27 22:15
 | Overlay and captions | accepted |  |
 | Miniature car park | accepted |  |
 | Sound and music | accepted | Final mix -16.0 LUFS |
-| Render and checking tools | in use | 2 workers, 35 to 46 frames per second |
-| Film entry that joins them | works | 36 frames per second at 1080p |
+| Render and checking tools | done | 116 parts rendered, all accepted |
+| Finished film | done | 74.7 minutes, 1080p, kept on the laptop |
 
 The video, voice files and models are kept on the laptop and are not in this repository.

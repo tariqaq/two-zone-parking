@@ -43,6 +43,10 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 22:12 | True cause of the empty pictures found | Too many render workers at once, not other programs. With 2 workers 0 of 272 pictures are empty. |
 | 22:13 | Final chapter rendered and scanned | 5,687 frames, none empty, no flashes, no freezes. |
 | 22:14 | Progress snippet 4 sent, full render started | 111 segments left. |
+| 22:24 | Two good parts of the film wrongly rejected by the empty-picture check | The check looked only at the middle, where the table is dark. It now looks at a wider area and still finds all 33 known bad pictures. |
+| 23:09 | Full film rendered | 1920 x 1080, 30 frames per second, 134,463 frames, 74.7 minutes, 4.7 GB, 8 chapter marks. |
+| 23:12 | Every frame scanned | No black, empty or damaged frame, no flashes, no still picture longer than 6 seconds. Sound -16.1 LUFS, peak -1.3 dB, same length as the picture. |
+| 23:13 | Voice timing measured in the finished file | 60 lines, 0 ms offset. |
 
 ## Before 2026-12-27
 
