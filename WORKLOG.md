@@ -1,7 +1,7 @@
 # Work log
 
 What was done and when, newest day first. Times are local (UTC+8).
-Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.md](tracking/TASKS.md). Choices and reasons: [tracking/DECISIONS.md](tracking/DECISIONS.md). Problems: [tracking/ISSUES.md](tracking/ISSUES.md). Reviews: [tracking/REVIEW.md](tracking/REVIEW.md).
+Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.md](tracking/TASKS.md). Choices and reasons: [tracking/DECISIONS.md](tracking/DECISIONS.md). Problems: [tracking/ISSUES.md](tracking/ISSUES.md). Reviews: [tracking/REVIEW.md](tracking/REVIEW.md). Agents: [tracking/AGENTS.md](tracking/AGENTS.md).
 
 ## 2026-12-27: build video
 
@@ -28,6 +28,9 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 21:24 | Script accepted again | 607 steps. All 79 light and digit states match an independent set of rules. |
 | 21:28 | Render and checking tools accepted for use | About 46 frames per second, so about 43 minutes for the 66 minute film. |
 | 21:28 | Voice check found wording traps | "Next red" sounds like "next read", "twenty to" like "twenty-two". All wire lines are being reworded. |
+| 21:31 | Camera round 1 done | Close-ups of both leg holes for every small part, tests framed on what they test, 73 test scenes checked by code. |
+| 21:32 | Camera speed measured over all 118,693 frames | 2.4 percent of the frames move faster than 30 px, top 167 px. Sent back with a limit of 32 px. |
+| 21:35 | Tracking extended | Table of all agents, their notes and the review reports are now part of every sync. |
 
 ## Before 2026-12-27
 
