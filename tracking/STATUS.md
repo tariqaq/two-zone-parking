@@ -1,6 +1,6 @@
 # Status
 
-Last sync: 2026-12-27 21:09
+Last sync: 2026-12-27 21:17
 
 **Now:** camera is being reworked for the explanations; voice lines are being checked; render tools are being measured.
 **Next:** sound mix with speech, draft of the whole film, review by separate agents.

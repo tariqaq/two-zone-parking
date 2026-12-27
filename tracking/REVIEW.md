@@ -14,3 +14,20 @@ Every module is checked by the orchestrator with its own test before it is used.
 | Render and checking tools | Frame count exact, joins clean, a planted fault is found | waiting |
 
 After the draft render, new agents that did not build anything review the film chapter by chapter. Each finding is confirmed by the orchestrator, fixed, and looked at again.
+
+## Review round 1, 776 pictures of all 601 steps
+
+Six reviewers who built nothing looked at every picture. The wire steps agree with the design data. Findings and their state:
+
+| No. | Finding | Weight | State |
+|---|---|---|---|
+| 1 | The 9 V check was shown with the circuit already connected | blocker, safety | being fixed: measured on the bare jack, before any wire |
+| 2 | The test probe in the introduction was drawn as a part of the circuit | blocker | being fixed: own model of a loose probe |
+| 3 | Colour bands of the 2.2 k and 3.3 k resistors wrong on the card | blocker | being fixed |
+| 4 | Status lights out of the picture in the tests of stage 4 | major | being fixed: rule added to the camera check |
+| 5 | Small parts without a close-up of their holes and polarity | major | being fixed: close-ups for every part |
+| 6 | Chips shown in place during explanations, before the wires | major | being fixed: outlines only |
+| 7 | Meter showed words such as HIGH instead of a reading | major | being fixed: probe steps with real readings |
+| 8 | Bottom rails were not measured in the power test | major | being fixed |
+| 9 | Target holes hidden behind displays | major | being fixed: steeper camera |
+| 10 | About 30 smaller points: units, empty cards, wording | minor | being fixed |
