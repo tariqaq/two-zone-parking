@@ -1,0 +1,16 @@
+# Review of the agents' work
+
+Every module is checked by the orchestrator with its own test before it is used. An agent's own report does not count as proof.
+
+| Module | Check by the orchestrator | Result |
+|---|---|---|
+| Voice | Listen test by numbers, transcription of the samples by a second model, licence read at the source, same voice over many short lines | waiting |
+| Narration script | Separate checker: 346 wires once and in order, 130 parts in the right stage, hole names and colours equal to `source/data.json`; test values run again in the simulator; whole text read | waiting |
+| 3D world | Stills of all boards and each wire phase compared with the published page; frame time and data size measured | waiting |
+| Camera and timeline | Both holes of all 346 wires inside the picture area; nothing placed is lost later; same frame gives the same state twice | waiting |
+| Overlay and captions | Stills in every chapter: text matches the data, no overlap, readable at phone size | waiting |
+| Miniature car park | Car count equals the sign; recommendation equals the simulator for all 64 pairs | waiting |
+| Sound | Loudness and peak measured with ffmpeg; clicks at the seat times; speech in front | waiting |
+| Render and checking tools | Frame count exact, joins clean, a planted fault is found | waiting |
+
+After the draft render, new agents that did not build anything review the film chapter by chapter. Each finding is confirmed by the orchestrator, fixed, and looked at again.

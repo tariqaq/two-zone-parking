@@ -1,7 +1,7 @@
 # Work log
 
 What was done and when, newest day first. Times are local (UTC+8).
-Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.md](tracking/TASKS.md). Choices and reasons: [tracking/DECISIONS.md](tracking/DECISIONS.md). Problems: [tracking/ISSUES.md](tracking/ISSUES.md).
+Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.md](tracking/TASKS.md). Choices and reasons: [tracking/DECISIONS.md](tracking/DECISIONS.md). Problems: [tracking/ISSUES.md](tracking/ISSUES.md). Reviews: [tracking/REVIEW.md](tracking/REVIEW.md).
 
 ## 2026-12-27: build video
 
@@ -13,7 +13,7 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 20:42 | First render test, one merged mesh of 1 million vertices | Picture correct, with shadows and two close-up insets. Too slow: 478 ms a frame. |
 | 20:44 | Second render test, instanced geometry | 38 ms a frame. NVENC works through the system ffmpeg, about 20 frames per second in one process. |
 | 20:45 | Wrote the shared spec and started seven more agents | Eight run in parallel: voice, 3D world, script, camera, overlay, car park, sound, render and checking tools. |
-| 20:50 | Set up the tracking files and the sync script | Every sync commits the video source locally and pushes these files. |
+| 20:47 | Set up the tracking files and the sync script | Every sync commits the video source locally and pushes these files. |
 
 ## Before 2026-12-27
 
