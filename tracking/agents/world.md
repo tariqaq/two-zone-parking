@@ -30,3 +30,7 @@ State: review round done (probe, J1 marks, meter, name tags, close-up hiding, LE
 - dark is scaled by 0.55 outside lot scenes. Lit display segments are never dimmed. Reveal fades the car park by k .45-.75.
 - Meter place: x 202, or 228 when z is beside the DC jack (-172..-50); z = clamp(mean probe z, -240, -25). director.ts frames x 232, which still covers both.
 - Measured js mean without first frame: 45-52 ms (ranges at W013, c1-x06, c2-x05), stringify 6-7 ms; target 40 missed.
+
+## Close-up wire cut
+- In insets only, wires not ending in the ringed hole and within 1.6 mm of it are cut 3.2 mm around it (cutAround in world.ts).
+- Checked on 692 wire ends: hidden before 238 (placed wires), 410 (all wires); now 0. Stills: W212, W216.

@@ -37,8 +37,11 @@ State: done against the real timeline; verify_ui: 346 wire cards, 130 parts, no 
 
 - Nothing is built yet, so meter readings are examples: test card prints "pass: <rule>" first (passRule in ui.tsx: caption/note, plus table for c1-x04, c3-x02, c3-x04) and marks each reading "example" (24px muted).
 
+- Close-up tabs: always 24px, within their square, hole whole (tabLabel in ui.tsx). dev/ui-labels.tsx measured 2986 labels: 0 too wide, 0 without hole.
+
 ## Commands
 - from film/: npx kinetograph still dev/ui-test.tsx <frame> -o <png>
 - npx kinetograph lint dev/ui-test.tsx
 - from film/: npx kinetograph still index.tsx <frame> -o <png>; node ../review/verify_ui.mjs
 - node dev/ui-bands.mjs; npx kinetograph still dev/ui-findings.tsx <0..12> -o <png>
+- npx kinetograph still dev/ui-labels.tsx 0 -o <png>   (all close-up tabs measured)

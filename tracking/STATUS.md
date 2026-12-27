@@ -1,6 +1,6 @@
 # Status
 
-Last sync: 2026-12-27 21:33
+Last sync: 2026-12-27 21:42
 
 **Now:** camera is finishing fix round 1; wire lines are being reworded for the ear; sound is under review.
 **Next:** second look at every step, then the full render (about 43 minutes) and the final checks.

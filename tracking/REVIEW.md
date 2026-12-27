@@ -21,13 +21,26 @@ Six reviewers who built nothing looked at every picture. The wire steps agree wi
 
 | No. | Finding | Weight | State |
 |---|---|---|---|
-| 1 | The 9 V check was shown with the circuit already connected | blocker, safety | being fixed: measured on the bare jack, before any wire |
-| 2 | The test probe in the introduction was drawn as a part of the circuit | blocker | being fixed: own model of a loose probe |
-| 3 | Colour bands of the 2.2 k and 3.3 k resistors wrong on the card | blocker | being fixed |
-| 4 | Status lights out of the picture in the tests of stage 4 | major | being fixed: rule added to the camera check |
-| 5 | Small parts without a close-up of their holes and polarity | major | being fixed: close-ups for every part |
-| 6 | Chips shown in place during explanations, before the wires | major | being fixed: outlines only |
-| 7 | Meter showed words such as HIGH instead of a reading | major | being fixed: probe steps with real readings |
-| 8 | Bottom rails were not measured in the power test | major | being fixed |
-| 9 | Target holes hidden behind displays | major | being fixed: steeper camera |
-| 10 | About 30 smaller points: units, empty cards, wording | minor | being fixed |
+| 1 | The 9 V check was shown with the circuit already connected | blocker, safety | solved: measured on the bare jack, before any wire |
+| 2 | The test probe in the introduction was drawn as a part of the circuit | blocker | solved: own model of a loose probe |
+| 3 | Colour bands of the 2.2 k and 3.3 k resistors wrong on the card | blocker | solved, all six values checked |
+| 4 | Status lights out of the picture in the tests of stage 4 | major | solved: rule in the camera check, close-up of the status lights |
+| 5 | Small parts without a close-up of their holes and polarity | major | solved: close-ups for every part |
+| 6 | Chips shown in place during explanations, before the wires | major | solved: outlines only |
+| 7 | Meter showed words such as HIGH instead of a reading | major | solved: probe steps, example readings marked as examples |
+| 8 | Bottom rails were not measured in the power test | major | solved |
+| 9 | Target holes hidden behind displays | major | solved; 238 more wire ends hidden by passing wires were found by code and freed |
+| 10 | About 30 smaller points: units, empty cards, wording | minor | most solved, rest in round 2 |
+
+## Review round 2, 887 pictures
+
+Six new reviewers checked the round 1 fixes and looked for new faults.
+
+| No. | Finding | Weight | State |
+|---|---|---|---|
+| 1 | The lesson about the test probe showed it dark on a pin that is tied to ground | blocker | being fixed |
+| 2 | Jumpers were moved with the power on in one test, against the film's own rule | major | being fixed |
+| 3 | Capacitor stripes and rail bridges could not be seen in the check before power | major | being fixed: flight along them with close-ups |
+| 4 | Spoken "high" and the probe picture were out of step in two tests | major | being fixed: steps follow the spoken words |
+| 5 | A passing wire covered the marked hole in close-ups | major | solved, 0 of 692 ends hidden |
+| 6 | About 25 smaller points | minor | being fixed |
