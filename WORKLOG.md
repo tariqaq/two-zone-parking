@@ -1,20 +1,19 @@
 # Work log
 
-What was done on this project, newest day first. Each entry says what changed, how it was checked, and what is still open.
-The instruction video itself is not in this repository. It stays on the laptop.
+What was done and when, newest day first. Times are local (UTC+8).
+Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.md](tracking/TASKS.md). Choices and reasons: [tracking/DECISIONS.md](tracking/DECISIONS.md). Problems: [tracking/ISSUES.md](tracking/ISSUES.md).
 
-## 2026-12-27: instruction video (in progress)
+## 2026-12-27: build video
 
-**Goal.** One long 1080p, 30 fps video in 3D that shows how to wire the whole system, one subsystem at a time: 130 parts and 346 wires, in the six build stages of [the build checklist](docs/5%20Build%20and%20test%20checklist.md). Local male narrator, English captions at the bottom.
-
-| Step | State | Notes |
+| Time | What | Result |
 |---|---|---|
-| Read Kinetograph and Cinetic before running them | done | Kinetograph renders the film. Cinetic is the guide for directing, pacing and review. |
-| Install Kinetograph 0.4.4 in the video project | done | `kinetograph doctor`: addon loaded, Skia on Vulkan, WebGL through ANGLE on D3D11, WebGPU on the RTX 4060. |
-| Test render of a three.js scene with shadows and two close-up insets | done | One merged mesh of 1 million vertices: 478 ms a frame. Instanced version: 38 ms a frame. NVENC works through the system ffmpeg, about 20 frames per second in one process. |
-| Local text-to-speech, male voice | running | Free open models only. Candidates are Qwen3-TTS and Kokoro. |
-| Shared spec, then eight agents in parallel | running | Voice, 3D world, narration script, camera director, overlay and captions, miniature car park for the opening, sound, render and checking tools. Script and wiring steps are generated from `source/data.json`, so hole names and colours match the wire list. |
-| Review by separate agents, then fixes | to do | |
+| 20:37 | Read Kinetograph and Cinetic before running anything from them | Kinetograph renders the film. Cinetic is the guide for directing, pacing and review. |
+| 20:38 | Installed Kinetograph 0.4.4 inside the video project | `kinetograph doctor`: addon loaded, Skia on Vulkan, WebGL through ANGLE on D3D11, WebGPU on the RTX 4060. |
+| 20:38 | Started the local voice work | Free open models only, male voice. |
+| 20:42 | First render test, one merged mesh of 1 million vertices | Picture correct, with shadows and two close-up insets. Too slow: 478 ms a frame. |
+| 20:44 | Second render test, instanced geometry | 38 ms a frame. NVENC works through the system ffmpeg, about 20 frames per second in one process. |
+| 20:45 | Wrote the shared spec and started seven more agents | Eight run in parallel: voice, 3D world, script, camera, overlay, car park, sound, render and checking tools. |
+| 20:50 | Set up the tracking files and the sync script | Every sync commits the video source locally and pushes these files. |
 
 ## Before 2026-12-27
 
