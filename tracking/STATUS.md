@@ -1,6 +1,6 @@
 # Status
 
-Last sync: 2026-12-28 00:04
+Last sync: 2026-12-29 02:11
 
 **Now:** the film is finished, checked and delivered.
 **Next:** hardware build by the students.
