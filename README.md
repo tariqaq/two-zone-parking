@@ -18,8 +18,8 @@ A digital parking counter for two zones with 7 spaces each, built from 74LS chip
 | Folder | Content |
 |---|---|
 | `index.html` | The 3D breadboard. Works offline: download it and open it in a browser |
-| `docs/` | Design reports (Gates 1 to 4), shopping list, pin tables, wire list, build and test checklist |
-| `images/` | Labelled drawing of each board |
+| `docs/` | Design reports (Gates 1 to 4), [shopping list](docs/Gate%203%20MSI%20report.md), pin tables, wire list, build and test checklist |
+| `images/` | Labelled drawing of each board, shopping list as pictures |
 | `circuitverse/` | Simulation files and pictures of the earlier gate-level version. The breadboard version uses counter, adder and comparator chips instead |
 | `source/` | The netlist, placement, wire router, rule check, simulator and tests |
 

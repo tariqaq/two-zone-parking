@@ -32,7 +32,7 @@ Two-Zone Parking Management System, 25 ICs on 5 breadboards. Everything here is 
 
 **4. Transistor, decoder, wiring.**
 - 2N3904: flat face towards row a. Left to right E (h49), B (h50), C (h51).
-- 74LS47: LT' and RBI' go straight to +5V. BI'/RBO' is also an output, so it goes to +5V through 2.2 kOhm and not directly. This uses three of the spare 2.2 kOhm resistors from the Gate 3 list (4 of 5 used).
+- 74LS47: LT' and RBI' go straight to +5V. BI'/RBO' is also an output, so it goes to +5V through 2.2 kOhm and not directly. With the pull-up on T the design needs four 2.2 kOhm resistors. The shopping list has 10.
 - Wires run flat with right-angle bends, around the parts and never through one. The longest is 258 mm. No two wires share a path.
 
 ## Checks
@@ -47,7 +47,7 @@ Limits of these checks: they have no gate delays (the 74LS191 timing was checked
 
 ## Good to know
 
-- The model uses 18 m of wire: red 2.7, black 2.5, blue 4.5, green 4.8, yellow 3.5. The 60 m in the Gate 3 list was a rough estimate. Half of it is enough.
+- The model uses 18 m of wire: red 2.7, black 2.5, blue 4.5, green 4.8, yellow 3.5. The shopping list has 10 m of each colour, at least twice the need.
 - Look at your boards first: some have the red and blue rails in the other order. Follow the colour, not the position.
 - Push buttons: the two legs that face each other across the trench must be the pair that is always connected. Check with the multimeter.
 - The 2N3904 legs must be spread to 2.54 mm.

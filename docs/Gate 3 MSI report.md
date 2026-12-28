@@ -1,10 +1,25 @@
 # Gate 3 report: shopping list
 
+**Updated 2026-12-29.** The list in section 1 is checked against the final wiring (Gate 4). Use this version for buying. What changed:
+
+| Item | Before | Now | Reason |
+|---|---|---|---|
+| 2.2 kOhm resistor | need 1, buy 5 | need 4, buy 10 | Gate 4 added one at each of the three 74LS47 chips |
+| 5 V regulator | LM7805CT or L7805CV | L7805CV | The LM7805CT is no longer made |
+| DC jack | type not given | female | The adapter has the plug |
+| 0.1 uF film or X7R capacitor | leg length not given | long legs | Its holes are 8 mm apart |
+| Wire | 10 to 15 m per colour, 60 m in total | 10 m per colour, 50 m in total | The final wiring uses 18 m |
+| Small screwdriver | not listed | 1 | For the screws of the DC jack |
+
+All other quantities are the same. Shop stock and prices were not checked. The rest of this report is from the time of Gate 3.
+
 Two-Zone Parking Management System. Gates 1 and 2 are approved, including your changes (EMPTY and NONE LEDs kept, 470 Ohm on Master-rst, 7805 supply). This gate is **waiting for approval**. Quantities are counted from a pin-level netlist of the design. That netlist gives the right displays and LEDs for all 64 count pairs in a logic check. Nothing has been built.
 
 **25 ICs in the circuit, 37 to buy with spares.**
 
 ## 1. Shopping list
+
+Pictures for the shop: [1 of 3](../images/Shopping%20list%201%20of%203.png), [2 of 3](../images/Shopping%20list%202%20of%203.png), [3 of 3](../images/Shopping%20list%203%20of%203.png).
 
 | Category | Exact Part / Value / Package | Min Qty | Recommended Spares | Total to Buy | Used In (Sub #) | Notes |
 |---|---|---|---|---|---|---|
@@ -21,39 +36,41 @@ Two-Zone Parking Management System. Gates 1 and 2 are approved, including your c
 | ICs | SN74LS191N up/down counter, DIP-16 | 2 | 1 | 3 | 2 | Mandatory |
 | ICs | SN74LS283N 4-bit adder, DIP-16 | 1 | 1 | 2 | 3 | Mandatory |
 | Transistor | 2N3904 NPN, TO-92 | 1 | 2 | 3 | 4 | Mandatory. TENS digit driver |
-| Displays | 7-segment, 1 digit, 0.56 inch, red, COMMON ANODE, 10-pin (Kingbright SA56-11EWA or same pinout) | 4 | 1 | 5 | 4 | Mandatory. Zone A, Zone B, TENS, ONES |
+| Displays | 7-segment, 1 digit, 0.56 inch, red, COMMON ANODE, 10-pin (Kingbright SA56-11EWA or same pinout) | 4 | 1 | 5 | 4 | Mandatory. Zone A, Zone B, TENS, ONES. 5161BS is fine, 5161AS is not |
 | LEDs | 5 mm LED, red | 3 | 2 | 5 | 2, 5 | FULL-A, FULL-B (mandatory), NONE (locked by you) |
 | LEDs | 5 mm LED, green | 4 | 2 | 6 | 5 | REC_A, REC_B (mandatory), AVAIL-A, AVAIL-B (optional) |
 | LEDs | 5 mm LED, yellow | 4 | 2 | 6 | 1, 5 | GATE-OP (mandatory), EMPTY-A, EMPTY-B (locked by you), reset (optional) |
 | Resistors | 470 Ohm, 1/4 W, 5% | 35 | 10 | 45 | 1, 2, 4, 5 | Mandatory. 23 segments, 11 LEDs, 1 Master-rst pull-down |
 | Resistors | 1 kOhm, 1/4 W, 5% | 4 | 6 | 10 | 1 | Mandatory. Pull-downs for the 4 car buttons |
-| Resistors | 2.2 kOhm, 1/4 W, 5% | 1 | 4 | 5 | 4 | Mandatory. Pull-up on T |
+| Resistors | 2.2 kOhm, 1/4 W, 5% | 4 | 6 | 10 | 3, 4 | Mandatory. Pull-up on T and one on BI'/RBO' of each 74LS47 |
 | Resistors | 3.3 kOhm, 1/4 W, 5% | 1 | 4 | 5 | 4 | Mandatory. 2N3904 base resistor |
 | Resistors | 10 kOhm, 1/4 W, 5% | 1 | 4 | 5 | 1 | Mandatory. NE555 RA |
 | Resistors | 68 kOhm, 1/4 W, 5% | 1 | 4 | 5 | 1 | Mandatory. NE555 RB |
 | Capacitors | 0.1 uF (104) ceramic, 25 V or more | 26 | 4 | 30 | All | Mandatory. 25 bypass (one per IC) + 1 at the 7805 output |
-| Capacitors | 0.1 uF (104) film, or ceramic marked X7R | 1 | 1 | 2 | 1 | Mandatory. NE555 timing. Not Y5V |
+| Capacitors | 0.1 uF (104) film, or ceramic marked X7R, long legs | 1 | 1 | 2 | 1 | Mandatory. NE555 timing. Not Y5V. The holes are 8 mm apart |
 | Capacitors | 10 nF (103) ceramic | 1 | 1 | 2 | 1 | Mandatory. NE555 pin 5 |
 | Capacitors | 0.22 uF (224) ceramic, 25 V or more | 1 | 1 | 2 | Power | Mandatory. 7805 input. 0.33 uF is also fine |
 | Capacitors | 100 uF electrolytic, 25 V | 2 | 1 | 3 | Power | Mandatory. 7805 input and output |
 | Capacitors | 10 uF electrolytic, 16 V or more | 5 | 1 | 6 | All | Mandatory. One on each breadboard supply rail |
-| Power | LM7805CT or L7805CV, 5 V regulator, TO-220 | 1 | 1 | 2 | Power | Mandatory (lecturer list) |
+| Power | L7805CV, 5 V regulator, TO-220 | 1 | 1 | 2 | Power | Mandatory (7805 on the lecturer list). Not 78L05 or 78M05. The LM7805CT also works, but it is no longer made |
 | Power | TO-220 heatsink, 20 C/W or lower, with screw or clip and thermal paste | 1 | 0 | 1 | Power | Mandatory |
 | Power | 9 V DC adapter, regulated, 1 A or more, 5.5 x 2.1 mm plug, centre-positive | 1 | 0 | 1 | Power | Mandatory. Not 12 V: the regulator would run much hotter |
-| Power | DC jack 5.5 x 2.1 mm to screw terminal | 1 | 0 | 1 | Power | Mandatory |
+| Power | DC jack, FEMALE, 5.5 x 2.1 mm to screw terminal | 1 | 0 | 1 | Power | Mandatory |
 | Power | 5 V DC adapter, regulated, 1 A or more | 0 | 0 | 0 (optional) | Power | OPTIONAL. Replaces the 7805, heatsink and 9 V adapter if the lecturer waives the 7805 |
 | Power | 9 V battery + clip | 0 | 0 | 0 (optional) | Power | NOT RECOMMENDED. Short demo backup only |
 | Switches | Tactile push button 6 x 6 mm, 4-pin, through-hole | 5 | 2 | 7 | 1 | Mandatory. A_IN, A_OUT, B_IN, B_OUT, Master-rst |
-| Breadboards | 830-point solderless breadboard, 165 x 55 mm | 5 | 0 | 5 | All | Mandatory. One per subsystem |
-| Wire | AWG 22 solid core, red | 10 m | 0 m | 10 m | All | +5V |
-| Wire | AWG 22 solid core, black | 10 m | 0 m | 10 m | All | GND |
-| Wire | AWG 22 solid core, blue | 15 m | 0 m | 15 m | All | Zone A signals |
-| Wire | AWG 22 solid core, green | 15 m | 0 m | 15 m | All | Zone B signals |
-| Wire | AWG 22 solid core, yellow | 10 m | 0 m | 10 m | All | Shared signals: clock, reset, sum, T, ONES |
+| Breadboards | 830-point solderless breadboard, 63 columns, 165 x 55 mm | 5 | 0 | 5 | All | Mandatory. One per subsystem |
+| Wire | AWG 22 solid core, red | 3 m | 7 m | 10 m | All | +5V |
+| Wire | AWG 22 solid core, black | 3 m | 7 m | 10 m | All | GND, temporary test jumpers |
+| Wire | AWG 22 solid core, blue | 5 m | 5 m | 10 m | All | Zone A signals |
+| Wire | AWG 22 solid core, green | 5 m | 5 m | 10 m | All | Zone B signals |
+| Wire | AWG 22 solid core, yellow | 4 m | 6 m | 10 m | All | Shared signals: clock, reset, sum, T, ONES |
 | Tools | Multimeter; wire stripper for AWG 22 | 1 | 0 | 1 | All | Needed to check 5.0 V before any IC goes in. Skip if you have them |
+| Tools | Small screwdriver | 1 | 0 | 1 | Power | For the screws of the DC jack. Skip if you have one |
 
 Buying rules:
 - Every logic chip must be **74LS** in a **DIP** package (TI ending "N"). No plain 74, 74HC or SMD parts. "HD74LS..P" and similar 74LS DIP parts from other makers are fine.
+- Do not accept 74LS174 for the 74LS175, 74LS192 or 74LS193 for the 74LS191, or 74LS83 for the 74LS283. Their pins or functions are different.
 - Displays must be **common anode**. Common cathode does not work with the 74LS47.
 - IC sockets are not needed on breadboards.
 - Wire must be **solid** core, not stranded.
@@ -125,6 +142,8 @@ The four car buttons go to 74LS175 inputs (limit 0.8 V), so they keep 1 kOhm.
 
 ## 3. Breadboards: 5, not 4
 
+**Do not build from this section.** Gate 4 moved parts: the car buttons are now on BB3 and the 7805 is at its right end. The final holes are in "3 Wire list" and in the 3D page.
+
 The parts need about 279 columns, with one free column between parts. Four boards have 252 and five have 315.
 
 | Board | Holds | Last column used (of 63) |
@@ -143,11 +162,11 @@ This is a first fit. Gate 4 sets the exact holes and can move parts between boar
 |---|---|---|
 | Red | +5V | 10 m |
 | Black | GND | 10 m |
-| Blue | Zone A signals | 15 m |
-| Green | Zone B signals | 15 m |
+| Blue | Zone A signals | 10 m |
+| Green | Zone B signals | 10 m |
 | Yellow | Shared signals: clock, reset, sum, T, ONES | 10 m |
 
-About 340 wires, roughly 33 m at assumed average lengths (5 to 25 cm). The list has about 80% extra for cutting waste and mistakes.
+The final design has 346 wires, 18 m in total: red 2.7, black 2.5, blue 4.5, green 4.8, yellow 3.5. 10 m per colour is at least twice the need.
 
 ## 5. Approval
 
