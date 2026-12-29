@@ -19,7 +19,7 @@ Two-Zone Parking Management System. Gates 1 and 2 are approved, including your c
 
 ## 1. Shopping list
 
-Pictures for the shop: [1 of 3](../images/Shopping%20list%201%20of%203.png), [2 of 3](../images/Shopping%20list%202%20of%203.png), [3 of 3](../images/Shopping%20list%203%20of%203.png).
+Pictures for the shop: [whole list in one picture](../images/Shopping%20list%20-%20all%20in%20one.png), or [1 of 3](../images/Shopping%20list%201%20of%203.png), [2 of 3](../images/Shopping%20list%202%20of%203.png), [3 of 3](../images/Shopping%20list%203%20of%203.png).
 
 | Category | Exact Part / Value / Package | Min Qty | Recommended Spares | Total to Buy | Used In (Sub #) | Notes |
 |---|---|---|---|---|---|---|
