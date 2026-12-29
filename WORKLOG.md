@@ -10,6 +10,7 @@ Current state: [tracking/STATUS.md](tracking/STATUS.md). Tasks: [tracking/TASKS.
 | 02:03 | Ten reviewers checked the shopping list against the final wiring and data sheets | Nothing that stops the build. All quantities right except the 2.2 kOhm resistor: need 4, not 1. |
 | 02:11 | Shopping list updated | 2.2 kOhm: buy 10. Regulator L7805CV. Female DC jack. Long legs on the NE555 timing capacitor. 10 m of each wire colour. Small screwdriver added. Every need number compared with the netlist by script. |
 | 02:11 | New shopping list pictures | Three pictures in `images/`, drawn from the updated table, changed lines marked. |
+| 22:42 | Whole list in one picture | `images/Shopping list - all in one.png`, same content as the three pictures. |
 
 ## 2026-12-27: build video
 
